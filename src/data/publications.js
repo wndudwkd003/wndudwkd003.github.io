@@ -26,7 +26,7 @@ export const publications = [
         date: "2026-12-14",
         authors: "Juyoung Kim, Ji-Hong Park, Sang-Min Choi and Gun-Woo Kim",
         note: "(BK21 CS 분야 우수학술대회)",
-        url: "",
+        url: "https://openreview.net/forum?id=JzMRYM38s8",
     },
     {
         id: "int-conf-2026-04-04",
